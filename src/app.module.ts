@@ -1,0 +1,11 @@
+import { Module } from '@nestjs/common';
+import { AppController } from './app.controller';
+import { AppService } from './app.service';
+import { CommunitiesModule } from './core/communities/communities.module';
+
+@Module({
+  imports: [CommunitiesModule],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}
